@@ -1,0 +1,8 @@
+{
+  "q1":{"amount":37,"unit":"EUR","sources":["A"]},
+  "q2":{"amount":37,"unit":"EUR","sources":["A"]},
+  "q3":{"amount":68,"unit":"EUR","sources":["C","D"]},
+  "q4":{"amount":51,"unit":"EUR","sources":["E"]},
+  "q5":{"amount":51,"unit":"USD","sources":["E"]},
+  "q6":{"amount":23,"unit":"EUR","sources":["F"]}
+}

@@ -1,0 +1,18 @@
+{
+  "cells": {
+    "A": {"item":"packing", "year":2024, "amount":37, "unit":"EUR"},
+    "B": {"item":"packing", "year":2025, "amount":37, "unit":"EUR"},
+    "C": {"item":"postage", "year":2024, "amount":68, "unit":"EUR"},
+    "D": {"item":"postage", "year":2025, "amount":51, "unit":"EUR"},
+    "E": {"item":"storage", "year":2024, "amount":51, "unit":"EUR"},
+    "F": {"item":"storage", "year":2025, "amount":23, "unit":"EUR"}
+  },
+  "questions": {
+    "q1":{"item":"packing","year":2024},
+    "q2":{"item":"packing","year":2025},
+    "q3":{"item":"postage","year":2024},
+    "q4":{"item":"postage","year":2025},
+    "q5":{"item":"storage","year":2024},
+    "q6":{"item":"storage","year":2025}
+  }
+}
